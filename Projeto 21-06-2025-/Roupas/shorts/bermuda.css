@@ -1,0 +1,45 @@
+ body { 
+font-family: Arial, sans-serif; 
+background-color: #f4f4f4; margin: 0; padding: 0;
+ }
+.secao{ 
+padding: 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; 
+    }
+.produto{ 
+background: white; padding: 10px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); text-align: center;
+     }
+.produto img{ 
+ max-width: 100%; border-radius: 8px; 
+    }
+.produto h {
+ margin: 10px 0 5px; font-size: 18px; 
+ }
+.produto p{ 
+  font-family: 'Montserrat', sans-serif;
+font-size: 14px; color: #555; 
+}
+.produto span{
+  font-family: 'Montserrat', sans-serif;
+display: block; margin-top: 8px; font-weight: bold; color: #0e0e0e; 
+ }
+
+     .header /*cor do cabeçalho 'que é preto'*/ {
+      background: #000;
+      color: #fff;  /*cor do 'Brox' cabeçalho*/
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;  /* tamando do brox*/
+    }
+
+    .header nav a /*cor das letras do cabeçalho*/ {
+      color: #fff;
+      margin: 0 10px;
+      font-family: 'Montserrat', sans-serif;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .logo /*tamanho do cabeçalho*/ {-size: 24px;
+      font-weight: bold;
+    }
